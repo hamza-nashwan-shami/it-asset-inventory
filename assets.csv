@@ -1,0 +1,6 @@
+Asset ID,Type,Brand/Model,Assigned To,Location,Status,Warranty End
+AST-001,Laptop,Dell Latitude 5420,Ahmed Ali,Office 1,In use,2027-03-14
+AST-002,Laptop,HP ProBook 450,Samira Hassan,Office 2,In use,2026-11-02
+AST-003,Printer,HP LaserJet Pro,Shared,Reception,In use,2027-08-19
+AST-004,Monitor,Lenovo ThinkVision,Unassigned,Storage,Available,2028-01-30
+AST-005,Router,MikroTik hEX,IT Team,Server Room,In use,2027-06-21
